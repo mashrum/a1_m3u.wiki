@@ -1,5 +1,5 @@
-Главная
-* EPG
+[Главная](https://github.com/mashrum/a1_m3u/wiki/Вітаем)
+* [Каналы и группы](https://github.com/mashrum/a1_m3u/wiki/Групы)
 > * Местные
 > * Детские
 > * Кино
