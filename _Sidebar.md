@@ -1,6 +1,8 @@
 [Галоўная](https://github.com/mashrum/a1_m3u/wiki/Вітаем)
-Агульная інфармацыя
-EGP
+> * Агульная інфармацыя
+> * EGP
+> * Лагатыпы
+> * Падтрымаць
 * [Каналы і группы](https://github.com/mashrum/a1_m3u/wiki/Групы)
 > * [Мясцовыя](https://github.com/mashrum/a1_m3u/wiki/Местные)
 > * Детские
