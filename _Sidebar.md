@@ -1,5 +1,5 @@
 [Галоўная](https://github.com/mashrum/a1_m3u/wiki/Вітаем)
-> * [Агульная інфармацыя] (https://github.com/mashrum/a1_m3u/wiki#АГУЛЬНАЯ-ІНФАРМАЦЫЯ)
+> * [Агульная інфармацыя](https://github.com/mashrum/a1_m3u/wiki#АГУЛЬНАЯ-ІНФАРМАЦЫЯ)
 > * EGP
 > * Лагатыпы
 > * Падтрымаць
