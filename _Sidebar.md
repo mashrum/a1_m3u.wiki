@@ -1,6 +1,6 @@
 [Главная](https://github.com/mashrum/a1_m3u/wiki/Вітаем)
 * [Каналы и группы](https://github.com/mashrum/a1_m3u/wiki/Групы)
-> * Местные
+> * [Местные](https://github.com/mashrum/a1_m3u/wiki/Местные)
 > * Детские
 > * Кино
 > * Музыка
