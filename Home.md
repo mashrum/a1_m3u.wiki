@@ -11,11 +11,15 @@ Cпіс **m3u** Live-TV каналаў для абанентаў сеткі ап
 
 ## ЯК СПАМПАВАЦЬ, ПАДКЛЮЧЫЦЬ
 
-Каб ваш IPTV кліент працаваў, неабходна 
-спампаваць файл [a1.m3u](https://github.com/mashrum/a1_m3u/blob/main/a1.m3u) і ўказаць шлях да яго на лакальным сховішчы
-ці
-ўказаць у наладах спасылку на файл праз Internet http://github.com/mashrum/a1_m3u/blob/main/a1.m3u
+Каб ваш IPTV кліент працаваў, яму неабходны спіс каналаў і адкуль іх браць у фармаце m3u.
+Раней аператар афіцыйна распаўсюджваў такі файл. Зараз вы можаце ўзяць яго тут – [a1.m3u](https://github.com/mashrum/a1_m3u/blob/main/a1.m3u) 
 Гэты спис-файл замяняе TVPACKET1.m3u TVPACKET2.m3u TVPACKET3.m3u и г.д.
+
+спампаваць файл [a1.m3u](https://github.com/mashrum/a1_m3u/blob/main/a1.m3u) і ўказаць шлях да яго на лакальным сховішчы
+
+ці
+
+ўказаць у наладах спасылку на файл праз Internet http://github.com/mashrum/a1_m3u/blob/main/a1.m3u
 
 ## EPG (электронная тэлепраграма)
 
