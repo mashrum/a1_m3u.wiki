@@ -5,7 +5,7 @@
 > * Падтрымаць
 * [Каналы і группы](https://github.com/mashrum/a1_m3u/wiki/Групы)
 > * [Мясцовыя](https://github.com/mashrum/a1_m3u/wiki/Местные)
-> * Детские
+> * [Детские](https://github.com/mashrum/a1_m3u/wiki/Детские)
 > * Кино
 > * Музыка
 > * Спорт
